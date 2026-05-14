@@ -1,0 +1,208 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+}
+
+/* NAVBAR */
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:20px 60px;
+}
+
+.logo{
+  font-size:28px;
+}
+
+.nav-links{
+  display:flex;
+  list-style:none;
+}
+
+.nav-links li{
+  margin-left:20px;
+}
+
+.nav-links a{
+  color:white;
+  text-decoration:none;
+}
+
+.nav-links a:hover{
+  color:#38bdf8;
+}
+
+/* HERO */
+
+header{
+  background:linear-gradient(135deg,#1e293b,#2563eb);
+  height:100vh;
+}
+
+.hero{
+  text-align:center;
+  margin-top:120px;
+}
+
+.hero h1{
+  font-size:55px;
+}
+
+.hero p{
+  margin:20px 0;
+  font-size:20px;
+}
+
+button{
+  padding:15px 30px;
+  border:none;
+  border-radius:30px;
+  background:#38bdf8;
+  color:white;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  transform:scale(1.1);
+}
+
+/* STATS */
+
+.stats{
+  display:flex;
+  justify-content:center;
+  gap:40px;
+  padding:80px;
+  background:#1e293b;
+  flex-wrap:wrap;
+}
+
+.stat-box h2{
+  font-size:40px;
+  color:#38bdf8;
+}
+
+/* SERVICES */
+
+.services{
+  padding:80px;
+  text-align:center;
+}
+
+.service-container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.card{
+  background:#1e293b;
+  padding:25px;
+  width:250px;
+  border-radius:15px;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+/* GALLERY */
+
+.gallery{
+  padding:80px;
+  text-align:center;
+}
+
+.gallery-container{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.gallery-item{
+  height:200px;
+  background:linear-gradient(135deg,#2563eb,#38bdf8);
+  border-radius:15px;
+}
+
+/* ABOUT */
+
+.about{
+  padding:80px;
+  text-align:center;
+  background:#111827;
+}
+
+/* CONTACT */
+
+.contact{
+  padding:80px;
+  text-align:center;
+}
+
+form{
+  display:flex;
+  flex-direction:column;
+  max-width:400px;
+  margin:auto;
+}
+
+input,textarea{
+  margin:10px 0;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+  text-align:center;
+  padding:80px;
+  background:#1e293b;
+}
+
+.newsletter input{
+  padding:12px;
+  width:250px;
+  border:none;
+  border-radius:20px;
+}
+
+/* FOOTER */
+
+footer{
+  text-align:center;
+  padding:20px;
+  background:#111827;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  nav{
+    flex-direction:column;
+  }
+
+  .hero h1{
+    font-size:35px;
+  }
+
+  .service-container{
+    flex-direction:column;
+    align-items:center;
+  }
+}
